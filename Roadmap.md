@@ -1,2 +1,12 @@
 # 1.0 Alpha 1
-## April 23 - May 23
+## June 4-10
+1. Articles
+2. Registration
+3. Login
+4. Sidebar
+
+## June 11-17
+1. Random articles
+2. Permissions
+3. Editing articles
+4. Basic admin panel functionality
