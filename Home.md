@@ -1,1 +1,1 @@
-Welcome to the DraiWiki wiki!
+[Documentation](https://draiwiki.robertmonden.com/wiki/index.php)
